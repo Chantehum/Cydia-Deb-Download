@@ -1,2 +1,8 @@
-# Cydia-Deb-Download
 Cydia 资源下载助手：一款轻量级的 Python 工具，旨在高效获取 Cydia 软件源中的 .deb 插件。支持关键词筛选与批量下载。本工具仅负责资源获取，安装部分请用户根据设备环境（如使用 Filza 或本地源）自行处理
+Cydia Package Downloader: A lightweight Python utility for efficiently fetching .deb packages from Cydia repositories. Features keyword filtering and bulk downloading. This tool focuses on resource acquisition; installation should be handled by the user (e.g., via Filza or local repo).
+Cydia パッケージダウンローダー: Cydia リポジトリから .deb パッケージを効率的に取得するための軽量 Python ツールです。キーワード検索と一括ダウンロードに対応。本ツールは取得のみを行い、インストールはユーザーが各自（Filza やローカルソース等）で行ってください。
+Cydia 패키지 다운로더: Cydia 저장소에서 .deb 패키지를 효율적으로 가져오기 위한 가벼운 Python 도구입니다. 키워드 필터링 및 일괄 다운로드를 지원합니다. 이 도구는 리소스 확보에 집중하며, 설치는 사용자가 장치 환경(Filza 또는 로컬 소스 등)에 따라 직접 수행해야 합니다
+Téléchargeur de paquets Cydia : Un utilitaire Python léger pour récupérer efficacement les paquets .deb depuis les dépôts Cydia. Comprend le filtrage par mots-clés et le téléchargement en lot. Cet outil se limite à l'acquisition ; l'installation est à la charge de l'utilisateur
+Cydia-Paket-Downloader: Ein leichtgewichtiges Python-Tool zum effizienten Abrufen von .deb-Paketen aus Cydia-Repositorys. Unterstützt Stichwortsuche und Massendownload. Dieses Tool dient nur der Beschaffung; die Installation erfolgt manuell durch den Nutzer
+Descargador de Paquetes Cydia: Una utilidad ligera en Python para obtener paquetes .deb de repositorios Cydia. Incluye filtrado por palabras clave y descarga masiva. Esta herramienta solo descarga; la instalación debe ser realizada por el usuario.
+Загрузчик пакетов Cydia: Легкая утилита на Python для эффективного получения .deb пакетов из репозиториев Cydia. Поддерживает поиск по ключевым словам и массовую загрузку. Этот инструмент предназначен только для скачивания; установка выполняется пользователем вручную
