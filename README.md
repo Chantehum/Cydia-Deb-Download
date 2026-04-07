@@ -19,7 +19,7 @@
 * 📊 **实时进度**：直观的下载进度条、速度显示及本地文件检测（跳过已存在文件）。
 
 ### 使用方法
-1. **运行程序**：`python down_cydia.py`
+1. **运行程序**：`python Deb_Download.py`
 2. **输入指令**：
    - `/lang` : 切换界面语言。
    - `关键词` : 直接输入搜索插件。
@@ -69,7 +69,7 @@ Cydia 저장소에서 `.deb` 패키지를 효율적으로 탐색하고 다운로
 
 ## 📂 Project Structure
 
-- `down_cydia.py`: Main script.
+- `Deb_Download.py`: Main script.
 - `downloads/`: Default directory for downloaded `.deb` files (Generated automatically).
 
 ## 📜 License
